@@ -1,0 +1,253 @@
+html {
+    overflow-y: scroll;
+}
+
+body.landingpage-page {
+    background-color: transparent;
+    margin: 0;
+    transition: background-color 0.6s linear;
+}
+
+body.aboutpage-page {
+    background-color: transparent;
+    margin: 0;
+    transition: background-color 0.6s linear;
+}
+
+body.landingpage-page.page-loaded {
+    background-color: black;
+}
+
+body.aboutpage-page.page-loaded {
+    background-color: white;
+}
+
+body.page-fading-out {
+    background-color: transparent;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+body.page-sliding-out-left,
+body.page-sliding-in-from-right {
+    animation-duration: 0.6s;
+    animation-timing-function: ease;
+}
+
+body.page-sliding-out-right,
+body.page-sliding-in-from-left {
+    animation-duration: 0.6s;
+    animation-timing-function: ease;
+}
+
+body.page-sliding-out-left {
+    animation-name: slide-out-left;
+}
+
+body.page-sliding-out-right {
+    animation-name: slide-out-right;
+}
+
+body.page-sliding-in-from-right {
+    animation-name: slide-in-from-right;
+}
+
+body.page-sliding-in-from-left {
+    animation-name: slide-in-from-left;
+}
+
+@keyframes slide-out-left {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slide-out-right {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes slide-in-from-right {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-in-from-left {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+body h1,
+body p,
+body a,
+body .textwall {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+body.page-loaded h1,
+body.page-loaded p,
+body.page-loaded a,
+body.page-loaded .textwall {
+    opacity: 1;
+}
+
+body.page-fading-out h1,
+body.page-fading-out p,
+body.page-fading-out a,
+body.page-fading-out .textwall {
+    opacity: 0;
+}
+
+h1 {
+    color: white;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 4vw;
+    font-weight: lighter;
+}
+
+p {
+    color: #999999;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 1.5vw;
+}
+
+.textwall {
+    margin: 15%;
+    color: #707070;
+    font-family: "Inter", "Noto Sans Lao", sans-serif;
+    font-size: 1.5vw;
+}
+
+.landingpage-page p {
+    color: #c1c1c1;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 1.5vw;
+}
+
+.landingpage-buttons a {
+    display: block;
+    margin: 1em 0;
+    color: #c1c1c1;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 1.5vw;
+    text-decoration: none;
+}
+
+.aboutpage-buttons a {
+    display: block;
+    color: #999999;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 1.5vw;
+    text-decoration: none;
+}
+
+.container-landingpage {
+    height: 70vh;
+    margin: calc(7vh + 44px) 0 7vh 0;
+
+    background-image: url("./images/backgroundMain.JPG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container-aboutpage {
+    height: 70vh;
+    margin: calc(7vh + 44px) 0 7vh 0;
+
+    background-image: url("./images/backgroundMain.JPG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.landingpage-header {
+    position: absolute;
+    top: 47%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+
+.landingpage-buttons {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 90%;
+    white-space: nowrap;
+}
+
+
+.aboutpage-buttons {
+    position: absolute;
+    top: 7vh;
+    left: 0;
+    height: 24px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    white-space: nowrap;
+}
+
+.landingpage-redirect a {
+    display: block;
+    margin: 0 0 0 15%;
+    color: black;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 1.5vw;
+    font-weight: lighter;
+    line-height: 24px;
+    text-decoration: none;
+}
+
+.page-redirect {
+    width: 25%;
+    margin-right: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #999999;
+    font-family: "Lao Sangam MN", "Noto Sans Lao", sans-serif;
+    font-size: 1.5rem;
+    font-weight: lighter;
+}
+
+.page-redirect p {
+    margin: 0;
+    line-height: 24px;
+}
